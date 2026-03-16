@@ -1,0 +1,11 @@
+google-generativeai
+psycopg2-binary
+sentence-transformers
+python-dotenv
+requests
+numpy
+python-telegram-bot==20.*
+aiohttp
+uvicorn
+starlette
+cachetools
