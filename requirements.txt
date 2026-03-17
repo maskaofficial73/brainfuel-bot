@@ -9,3 +9,5 @@ aiohttp
 uvicorn
 starlette
 cachetools
+flask
+gunicorn
